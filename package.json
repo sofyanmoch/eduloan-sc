@@ -1,0 +1,52 @@
+{
+  "name": "eduloan-mantle",
+  "version": "1.0.0",
+  "description": "Decentralized Education Loan System on Mantle Network",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
+    "compile": "hardhat compile",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network mantleTestnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network mantleMainnet",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "interact:testnet": "hardhat run scripts/interact.js --network mantleTestnet",
+    "interact:mainnet": "hardhat run scripts/interact.js --network mantleMainnet",
+    "interact:local": "hardhat run scripts/interact.js --network localhost",
+    "node": "hardhat node",
+    "verify:testnet": "hardhat verify --network mantleTestnet",
+    "clean": "hardhat clean"
+  },
+  "keywords": [
+    "blockchain",
+    "defi",
+    "education",
+    "loan",
+    "mantle",
+    "rwa",
+    "smart-contract",
+    "solidity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.0",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@typechain/ethers-v6": "^0.5.0",
+    "@typechain/hardhat": "^9.0.0",
+    "@types/chai": "^4.2.0",
+    "@types/mocha": ">=9.1.0",
+    "chai": "^4.2.0",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.8",
+    "solidity-coverage": "^0.8.0",
+    "typechain": "^8.3.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0"
+  }
+}
